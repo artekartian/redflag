@@ -152,3 +152,7 @@ blockquote { font-family: var(--serif); font-size: 28px; line-height: 1.22; lett
 @media (max-width: 980px) { .pt h3 { min-height: auto; } }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (min-width: 768px) {
+.hero-text { display:flex; flex-direction:column; align-items:flex-start; }
+.hero-text .go { margin-top:auto; } }
