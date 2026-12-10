@@ -1,4 +1,4 @@
-/* RedFlag 2027 | kierunek: dokument, nie szablon | mobile-first | jedna reguła = jedna linia */
+/* RedFlag 2027 */
 
 :root { --red: #E10600; --ink: #141414; --paper: #F2F0EB; --paper-2: #E9E6DF; --muted: #5E5B55; --rule: #141414; --pad: 18px; --sec: 48px; --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; --sans: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; --mono: ui-monospace, "SF Mono", Consolas, "Liberation Mono", monospace; }
 
